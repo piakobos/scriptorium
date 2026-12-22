@@ -1,17 +1,23 @@
 # Scriptorium
 
-A desktop Bible study reader for Windows, macOS and Linux, with dictionaries, commentary and personal notes.
+Scriptorium is a desktop Bible study reader for Windows, macOS and Linux. It includes dictionaries, commentaries and a place for personal notes.
 
-## Downloads
+## Download the app
 
-Open this repository's **Releases** page and choose the download for your computer:
+Choose your platform from [Releases](https://github.com/piakobos/scriptorium/releases) or open the matching file below and choose **Download raw file**. Each package is over 1 GB. If you get a tiny text file, you have a Git LFS pointer. Download the full package from the file page.
 
-- **Windows:** `Scriptorium Setup.exe`
-- **Mac:** `Scriptorium Mac.zip`
-- **Linux:** `Scriptorium Linux.tar.gz`
+* [Mac](release-assets/Scriptorium%20Mac.zip) works on Intel and Apple silicon. Download the ZIP to your Mac and open it in Finder. Extract it into a fresh folder, then move the whole **Scriptorium.app** into Applications. Allow about 7 GB of free space. Keep your existing notes when updating.
+* [Windows](release-assets/Scriptorium%20Setup.exe) requires Microsoft Edge WebView2. Close Scriptorium before running the installer.
+* [Linux](release-assets/Scriptorium%20Linux.tar.gz) includes runtimes for x86-64 and ARM64 systems with glibc. Extract the archive into your home folder and run **Start Scriptorium.sh**.
 
-Included texts retain their original licences and restrictions; see Sources & help in the app and its bundled credits.
+### Opening the Mac app
+
+The Mac build is unsigned and has not been notarized by Apple. macOS may ask for approval or block it. Only open software you trust. Keep macOS security protections enabled. If the app cannot open its own window, try **Open Scriptorium in browser.command** from the extracted folder. **Show startup log.command** can help diagnose startup problems.
+
+For extraction errors, download the complete ZIP again and extract into a new folder. The repository's **Code → Download ZIP** option packages the repository and may contain pointers in place of the application files.
+
+Included texts retain their original licences and restrictions. See **Sources & help** in the app and its bundled credits.
 
 ## Preparing a release
 
-The local `release-assets` folder contains only these three application packages. See `UPLOAD INSTRUCTIONS.txt` for the upload procedure. Source/import archives, reports, checksums and release notes stay in the master project's commentary_sources or Preserved history folders. The former Delivery folder has been retired.
+See [Upload instructions](UPLOAD%20INSTRUCTIONS.txt). Keep only the three application packages in the release-assets folder.
