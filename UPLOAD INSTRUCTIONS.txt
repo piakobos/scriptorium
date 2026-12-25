@@ -1,5 +1,5 @@
 SCRIPTORIUM — UPLOAD INSTRUCTIONS
-Updated 22 December 2026
+Updated 25 December 2026
 
 Keep exactly these downloads in release-assets
 
@@ -10,7 +10,7 @@ Keep exactly these downloads in release-assets
 Each must be smaller than 2,000,000,000 bytes. Keep the filenames and formats.
 Keep checksums, build reports, backups, private data and import archives outside
 the GitHub folder. The December verification files are in the master project's
-Preserved history folder under Release verification 2026-12-22.
+Preserved history folder under Release verification 2026-12-25.
 
 UPDATING THE REPOSITORY
 
